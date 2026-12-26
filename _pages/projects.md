@@ -2,7 +2,7 @@
 layout: page
 permalink: /projects/
 title: Projects
-description: Some projects I've worked for my own learning
+description: Some projects I've worked on for my own learning
 nav: true
 nav_order: 5
 ---

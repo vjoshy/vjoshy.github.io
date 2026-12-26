@@ -25,7 +25,7 @@ To build locally without touching the project folder:
 LANG=en_US.UTF-8 LC_ALL=en_US.UTF-8 bundle exec jekyll build -d /tmp/site-preview
 ```
 
-Without the UTF-8 settings, the build can fail while converting a notebook.
+Without the UTF-8 settings, the production build can fail while compressing CSS.
 
 ## Site rules
 
