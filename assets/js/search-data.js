@@ -32,7 +32,7 @@ ninja.data = [{
           },
         },{id: "nav-projects",
           title: "Projects",
-          description: "Some projects I&#39;ve worked for my own learning",
+          description: "Some projects I&#39;ve worked on for my own learning",
           section: "Navigation",
           handler: () => {
             window.location.href = "/projects/";
@@ -44,12 +44,7 @@ ninja.data = [{
           handler: () => {
             window.location.href = "/books/";
           },
-        },{id: "books-the-godfather",
-          title: 'The Godfather',
-          description: "",
-          section: "Books",handler: () => {
-              window.location.href = "/books/the_godfather/";
-            },},{id: "news-graduated-from-bmath-hons-mathematical-science",
+        },{id: "news-graduated-from-bmath-hons-mathematical-science",
           title: 'Graduated from BMath.(Hons) Mathematical Science!',
           description: "",
           section: "News",},{id: "news-started-msc-applied-statistics-at-university-of-guelph",
